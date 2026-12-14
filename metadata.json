@@ -1,0 +1,6 @@
+{
+  "name": "@Voice VN — Trình Đọc Văn Bản Tiếng Việt",
+  "description": "Công cụ đọc văn bản tiếng Việt với 5 giọng đọc tự nhiên, đồng bộ highlight từng câu, từ điển sửa phát âm, nhập bài từ URL và extension quét chuột đọc mọi trang web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
